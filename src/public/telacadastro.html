@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tela Cadastro </title>
+  
+  <link rel="stylesheet" href="/css/telacadastro.css">
+</head>
+<body>
+  <main class="container" role="main">
+    <h1>Crie seu Cadastro aqui!</h1>
+    <p class="lead">Preencha os dados para criar sua conta</p>
+
+    <form id="signup" novalidate>
+      <div class="field">
+        <label for="name">Nome completo</label>
+        <input id="name" name="name" type="text" placeholder="Seu nome" required>
+        <div id="nameError" class="error"></div>
+      </div>
+
+      <div class="field">
+        <label for="email">E-mail</label>
+        <input id="email" name="email" type="email" placeholder="voce@exemplo.com" required>
+        <div id="emailError" class="error"></div>
+      </div>
+
+      <div class="field">
+        <label for="phone">Telefone</label>
+        <input id="phone" name="phone" type="tel" placeholder="(99) 99999-9999">
+        <div id="phoneError" class="error"></div>
+      </div>
+
+      <div class="row">
+        <div class="field half">
+          <label for="password">Senha</label>
+          <div class="toggle-pwd">
+            <input id="password" name="password" type="password" placeholder="Mínimo 6 caracteres" required>
+            <button type="button" id="togglePwd1">👁️</button>
+          </div>
+          <div id="pwdError" class="error"></div>
+        </div>
+
+        <div class="field half">
+          <label for="confirm">Confirme a senha</label>
+          <div class="toggle-pwd">
+            <input id="confirm" name="confirm" type="password" placeholder="Repita a senha" required>
+            <button type="button" id="togglePwd2">👁️</button>
+          </div>
+          <div id="confirmError" class="error"></div>
+        </div>
+      </div>
+
+      <div style="margin-top:8px">
+        <button class="btn" type="submit" id="submitBtn">Criar conta</button>
+      </div>
+
+      <div id="formResult"></div>
+    </form>
+  </main>
+  <button onclick="window.location.href='/telainformativa.html'">Avançar</button>
+
+
+  <script src="../js/telacadastro.js"></script>
+</body>
+</html>

@@ -1,0 +1,94 @@
+:root {
+  --bg1:#f3f4f6;
+  --card:#ffffff;
+  --accent:#4f46e5;
+  --muted:#000000;
+  --danger:#b91c1c;
+  --radius:10px;
+}
+*{box-sizing:border-box}
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: Arial, sans-serif;
+  /* aqui você troca pelo caminho da sua imagem */
+  background: url("../imagens/ChatGPT\ Image\ 30\ de\ set.\ de\ 2025\,\ 09_34_42.png") no-repeat center center/cover;
+  background-size: cover; /* mostra a imagem inteira */
+  background-attachment: fixed; /* opcional, mantém fixa no scroll */
+  padding: 10px;
+  color: #000000;
+}
+
+.container {
+  width:100%;
+  max-width:460px;
+  background:var(--card);
+  border-radius:var(--radius);
+  padding:26px;
+  box-shadow:0 12px 30px rgba(15,23,42,0.08);
+  transform: translateX(-450px); /* desloca um pouco para a esquerda */
+}
+
+h1 {margin:0 0 10px;font-size:20px}
+p.lead {margin:0 0 18px;color:var(--muted);font-size:14px}
+
+form .field {margin-bottom:14px}
+label {display:block;font-size:13px;margin-bottom:6px;color:#000000}
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="password"] {
+  width:100%;
+  padding:11px 12px;
+  border-radius:8px;
+  border:1px solid #000000;
+  font-size:14px;
+  background:transparent;
+}
+
+.row {display:flex;gap:10px}
+.half {flex:1}
+
+.btn {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: 0;
+  background-color: #000000; /* preto sólido */
+  color: #ffffff; /* texto branco */
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 15px;
+  transition: background 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #333333; /* um preto mais claro no hover */
+}
+
+.toggle-pwd {
+  position:relative;
+  display:flex;
+  align-items:center;
+}
+.toggle-pwd button {
+  position:absolute;
+  right:8px;
+  top:50%;
+  transform:translateY(-50%);
+  border:0;
+  background:transparent;
+  cursor:pointer;
+  font-size:16px;
+  padding:6px;
+}
+
+.error {color:var(--danger);font-size:13px;margin-top:6px}
+.success {color:rgb(0, 0, 0);font-size:14px;margin-top:8px}
+
+@media (max-width:480px){
+  .container {padding:18px}
+}
